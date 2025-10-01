@@ -8,13 +8,13 @@
 import SwiftUI
 
 struct CloseButtonView: View {
-    //  @Environment(\.dismiss) var dismiss
-    @Environment(\.presentationMode) var presentationMode
+    @Environment(\.dismiss) var dismiss
+    //@Environment(\.presentationMode) var presentationMode
     
     var body: some View {
         Button(action: {
-            self.presentationMode.wrappedValue.dismiss()
-            //dismiss()
+           // self.presentationMode.wrappedValue.dismiss()
+            dismiss()
         }){
             Image(systemName: "square.and.arrow.down")
             
